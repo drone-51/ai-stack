@@ -123,13 +123,15 @@ ai-stack/
 
 ### 1. Place a GGUF Model
 
-Place at least one `.gguf` language model in the `models/` directory:
+Download [LFM2.5-350M-Q4_K_M.gguf](https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/main/LFM2.5-350M-Q4_K_M.gguf?download=true) (about 229 MB) into the `models/` directory:
 
 ```bash
 mkdir -p models
-# Example: Download or copy any compatible GGUF model into models/
-# e.g., cp /path/to/my-model-Q4_K_M.gguf models/
+curl -L 'https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/main/LFM2.5-350M-Q4_K_M.gguf?download=true' \
+  -o models/LFM2.5-350M-Q4_K_M.gguf
 ```
+
+Review the model repository's license before use; model weights may have terms separate from this project's license.
 
 ### 2. Configure Dependencies
 

@@ -121,13 +121,15 @@ ai-stack/
 
 ### 1. Afegeix un model GGUF
 
-Col·loca com a mínim un model de llenguatge `.gguf` al directori `models/`:
+Baixa [LFM2.5-350M-Q4_K_M.gguf](https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/main/LFM2.5-350M-Q4_K_M.gguf?download=true) (uns 229 MB) al directori `models/`:
 
 ```bash
 mkdir -p models
-# Exemple: baixa o copia qualsevol model compatible amb llama.cpp a models/
-# p. ex.: cp /ruta/al/meu-model-Q4_K_M.gguf models/
+curl -L 'https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/main/LFM2.5-350M-Q4_K_M.gguf?download=true' \
+  -o models/LFM2.5-350M-Q4_K_M.gguf
 ```
+
+Abans d'utilitzar-lo, consulta la llicència del repositori del model; els pesos poden tenir unes condicions diferents de les d'aquest projecte.
 
 ### 2. Configura les dependències
 
