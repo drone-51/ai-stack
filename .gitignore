@@ -1,3 +1,14 @@
+# AI-Stack specific ignores
+
+dependencies/*
+models/*
+logs/*
+config/librechat_env.txt
+config/librechat.yaml
+config/server-config.yaml
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
